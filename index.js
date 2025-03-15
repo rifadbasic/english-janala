@@ -254,8 +254,8 @@ const displayLessons = (lessons) => {
       <button onclick="wordDetails('${element.id}')" class="btn">
         <i class="fa-solid fa-circle-info"></i>
       </button>
-      <button class="btn">
-      <i id="word-btn" onclick="playWord('${element.word}')" class="fa-solid fa-volume-high"></i>
+      <button class="btn p-0">
+      <i id="word-btn" onclick="playWord('${element.word}')" class="p-4 fa-solid fa-volume-high"></i>
       </button>
     </div>
   </div>
