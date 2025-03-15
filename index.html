@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+  <title>English Janala</title>
+
+  <!-- daisyUI cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  
+
+
+  <!-- font awesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+  <!-- style css -->
+   <style>
+
+    .hind-siliguri-font {
+      font-family: "Hind Siliguri", sans-serif;
+    }
+
+    .inter-font {
+      font-family: "Inter", sans-serif;
+      font-optical-sizing: auto;
+    }
+
+    .tiro-bng {
+      font-family: "Tiro Bangla", serif;
+    }
+
+    .poppins-eng {
+      font-family: "Poppins", sans-serif;
+    }
+
+    .active{
+      background-color: #422AD5;
+      color: #fff;
+    }
+
+    html{
+      scroll-behavior: smooth;
+    }
+
+    #navbar{
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 9;
+    }
+   </style>
+
+  
+
+</head>
+<body class="poppins-eng">
+  <header class="mb-[100px] md:mb-6 ">
+    <div id="navbar" class=" bg-gray-100 p-4 border-b border-gray-300 hidden">
+      <nav class="flex justify-between w-11/12 mx-auto ">
+        <div class="flex items-center">
+          <p class="poppins-eng text-lg font-semibold">English</p>
+          <img class="w-10" src="assets/logo.png" alt="">
+          <p class="tiro-bng text-base">জানালা</p>
+      
+        </div>
+  
+        <div class="flex gap-3 items-center">
+          <a href="#faq" class="btn text-[#422AD5] flex items-center gap-2 border-2 border-[#422AD5] hover:bg-[#422AD5] hover:text-white">
+            <i class="fa-solid fa-circle-question"></i>
+            FAQ
+          </a>
+          <a href="#main" class="btn text-[#422AD5] flex items-center gap-2 border-2 border-[#422AD5] hover:bg-[#422AD5] hover:text-white">
+            <i class="fa-solid fa-book-open"></i>
+            Learn
+          </a>
+          <a onclick="logout()" id="logout-btn" class="btn text-[#422AD5] flex items-center gap-2 border-2 border-[#422AD5] hover:bg-[#422AD5] hover:text-white"> 
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Log Out
+          </a>
+        </div>
+      </nav>
+    </div>
+
+    <head class="flex justify-between w-11/12 mx-auto ">
+
+      <div id="hero" class="hero bg-white min-h-screen">
+        <div class="flex flex-col md:flex-row-reverse">
+          <img
+            src="assets/hero-student.png"
+            class="max-w-sm rounded-lg " />
+          <div class="text-center md:text-left">
+            <h1 class="text-[48px] font-bold poppins-eng"><span class="text-[#00BCFF]">English</span> is Easy!!</h1>
+            <p class="py-6 hind-siliguri-font max-w-[500px]">
+              আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ
+            </p>
+            <div id="input-field" class=" flex flex-col mb-3 justify-center items-center md:items-start">
+              <input id="username" type="text" placeholder="Enter Your Name" class="input input-bordered w-full max-w-xs poppins-eng mb-4" required>
+              <input id="password" type="text" placeholder="......." class="input input-bordered w-full max-w-xs poppins-eng" required>
+            </div>
+
+            <div class="flex flex-col gap-4 justify-center items-center md:items-start">
+              <button id="login-btn" onclick="login()" class="btn btn-primary poppins-eng hover:bg-purple-700 ">Get Started</button>
+            <button id="visit-btn" class="btn btn-primary poppins-eng hidden">Visit More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </head>
+  </header>
+
+  <!-- main container -->
+  <main id="main" class="w-11/12 mx-auto pt-20 items-center text-center mb-6 hidden">
+    <!-- section learn card -->
+    <section class="mb-[100px]">
+      <h3 class="text-2xl font-bold mb-6"><span class="text-[#00BCFF] ">Let's</span> Learn Vocabularies</h3>
+      <div id="lessons-container" class="grid grid-cols-4 md:grid-cols-5 lg:grid-cols-7 justify-center gap-2">
+        <!-- lesson btn -->
+      </div>
+      
+     
+      
+
+      <!-- cards -->
+      <div class=" mt-4 bg-gray-100 rounded-lg p-4">
+
+         <!-- loader -->
+        <section class="w-11/12 mb-8 mx-auto justify-center items-center text-center">
+          <span id="loader" class="loading loading-dots loading-xl hidden"></span>
+         </section>
+
+        <div id="lesson-word-container" class="grid  grid-cols-2 md:grid-cols-3 gap-4">
+          <!-- words -->
+          <div class="flex flex-col mt-10 mb-10 mx-auto col-span-full justify-center items-center text-center">
+            <p class="hind-siliguri-font text-[#79716B] mb-3 text-sm">আপনি এখনো কোন Lesson Select করেন নাই।</p>
+          <h3 class="hind-siliguri-font text-[#292524] text-2xl font-bold">একটি Lesson Select করুন।</h3>
+          </div>
+
+          
+
+          <!-- lesson words -->
+        </div>
+      </div>
+
+    </section>
+
+    <!-- modal -->
+     
+<dialog id="word_details" class="modal">
+  <div class="modal-box">
+
+
+    <!-- modal container -->
+    <div id="word-details-container">
+
+    </div>
+    
+
+
+    <div class="">
+      <form class="flex items-start mt-4" method="dialog">
+        
+        
+          <button class="btn btn-primary ">Complete Learning</button>
+        
+      </form>
+    </div>
+  </div>
+</dialog>
+    
+    <!-- section fqa -->
+    <section id="faq" class="pt-20">
+      <h3 class="text-2xl font-bold mb-6"><span class="text-[#00BCFF] ">Frequently </span>Asked Questions</h3>
+      <!-- section fqa -->
+
+      <div class="flex flex-col items-start text-left mb-6 gap-3">
+
+        <div class="collapse collapse-plus bg-base-300">
+          <input type="radio" name="my-accordion-3" checked="checked" />
+          <div class="collapse-title font-semibold">The difference between var, let, and const.</div>
+          <div class="collapse-content text-sm">Var is function-scoped, can be redeclared and updated. Let is block-scoped, can be updated but not redeclared.Const is block-scoped, cannot be updated or redeclared.</div>
+        </div>
+
+        <div class="collapse collapse-plus bg-base-300">
+          <input type="radio" name="my-accordion-3" />
+          <div class="collapse-title font-semibold"> The difference between map(), forEach(), and filter().</div>
+          <div class="collapse-content text-sm">map() returns a new array by transforming elements.forEach() iterates over elements without returning a new array.filter() returns a new array with elements that meet a condition.</div>
+        </div>
+
+        <div class="collapse collapse-plus bg-base-300">
+          <input type="radio" name="my-accordion-3" />
+          <div class="collapse-title font-semibold">Explain arrow functions and how they are different from regular functions?</div>
+          <div class="collapse-content text-sm">Arrow functions have shorter syntax, no this binding, and can't be used as constructors, unlike regular functions in JavaScript.</div>
+        </div>
+
+        <div class="collapse collapse-plus bg-base-300">
+          <input type="radio" name="my-accordion-3" />
+          <div class="collapse-title font-semibold">How JavaScript Promises work?</div>
+          <div class="collapse-content text-sm">JavaScript Promises handle async operations, resolving (fulfilled) or rejecting (rejected), using .then(), .catch(), and .finally() for chaining and error handling.</div>
+        </div>
+
+        <div class="collapse collapse-plus bg-base-300">
+          <input type="radio" name="my-accordion-3" />
+          <div class="collapse-title font-semibold">How closures work in JavaScript?</div>
+          <div class="collapse-content text-sm">Closures allow functions to access variables from their outer scope even after the outer function has executed, preserving state.</div>
+        </div>
+
+      </div>
+    </section>
+
+
+  </main>
+  
+  <!-- footer section -->
+  <footer class="w-11/12 mx-auto mt-[100px]">
+
+    <footer class="flex gap-6 justify-between flex-col md:flex-row bg-white border-t-1 border-orange-300 text-neutral-content p-10">
+      <aside>
+        <div class="flex items-center">
+          <p class="poppins-eng text-lg text-black font-semibold">English</p>
+          <img class="w-10" src="assets/logo.png" alt="">
+          <p class="tiro-bng text-black text-base">জানালা</p>
+      
+        </div>
+        <p class="hind-siliguri-font text-black">
+          ইংরেজি শিখুন সহজে
+          
+        </p>
+        <p class="hind-siliguri-font text-black"> Providing ED-Tech Applications since 2025</p>
+      </aside>
+
+      <nav>
+        <h6 class="footer-title text-gray-700">FOLLOW US</h6>
+        <div class="max-w-[150px] grid grid-flow-col gap-4 text-black">
+          <a class="cursor-pointer">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          
+          <a class="cursor-pointer">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+
+          <a class="cursor-pointer">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a class="cursor-pointer">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </nav>
+    </footer>
+
+  </footer>
+
+
+
+<!-- sweet alert cdn -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<!-- js file -->
+ <script src="index.js"></script>
+</body>
+</html>
+
+
+
+
+
